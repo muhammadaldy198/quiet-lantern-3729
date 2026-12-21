@@ -3,8 +3,8 @@ import os
 
 # One spoken line, written exactly as judged.
 TEXT = (
-    "I saw Daddy fall asleep on page four, Mama. He snored on the "
-    "dinosaur, so we have to read it again for him."
+    "I watched you hide the peas under your napkin, Daddy, all "
+    "five of them, so I get dessert first."
 )
 
 

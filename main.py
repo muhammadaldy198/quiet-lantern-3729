@@ -3,8 +3,8 @@ import os
 
 # One spoken line, written exactly as judged.
 TEXT = (
-    "Grandma said two stories on the phone, Mama. Tell her no if "
-    "you want. She knows where you live."
+    "I saw Daddy fall asleep on page four, Mama. He snored on the "
+    "dinosaur, so we have to read it again for him."
 )
 
 
